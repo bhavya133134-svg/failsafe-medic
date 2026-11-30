@@ -1,0 +1,26 @@
+{
+    "monitoring_interval": 10,
+
+    "services": [
+        "ssh",
+        "nginx",
+        "mysql"
+    ],
+
+    "thresholds": {
+        "cpu_warning": 80,
+        "cpu_critical": 90,
+        "memory_warning": 80,
+        "disk_warning": 80,
+        "disk_critical": 90
+    },
+
+    "recovery": {
+        "auto_restart_services": false,
+        "max_restart_attempts": 2
+    },
+
+    "simulation": {
+        "safe_mode": true
+    }
+}

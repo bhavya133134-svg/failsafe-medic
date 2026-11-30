@@ -1,0 +1,5 @@
+# FailSafe Medic uses only the Python standard library.
+# This file is intentionally kept minimal per the project's
+# "do not overengineer / avoid unnecessary dependencies" principle.
+#
+# No third-party packages are required to run the application.
